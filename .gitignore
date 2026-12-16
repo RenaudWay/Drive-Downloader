@@ -1,0 +1,11 @@
+# Your own Google login files: never upload these
+credentials.json
+token.json
+client_secret*.json
+*.pem
+*.key
+.env
+# Downloaded files and Mac/Python clutter
+downloads/
+.DS_Store
+__pycache__/
