@@ -47,4 +47,10 @@ Run it from this folder: it looks for `credentials.json` and `token.json` in the
 - Google Docs, Sheets and Slides have no file size in Drive, so they are skipped. Ordinary files (video, audio, images, PDFs, zips…) are downloaded as they are.
 - It asks Google to download files even if Google has flagged them as possibly harmful (`acknowledgeAbuse=true`), so only use it on folders you trust.
 
+## Licence
+
+Drive Downloader is free software: you can use, share and change it under the terms of the **GNU General Public License v3 or later**. See [LICENSE](LICENSE). If you share a changed version, you share its source code too.
+
+It comes with **no warranty**, as the licence explains.
+
 Made by RenaudWay Corp, with help from Gemini.
